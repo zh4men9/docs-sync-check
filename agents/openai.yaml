@@ -1,0 +1,4 @@
+interface:
+  display_name: "Docs Sync Check"
+  short_description: "Keep README and usage notes in sync after code changes"
+  default_prompt: "Use $docs-sync-check to update the affected README and in-file usage notes for this code change."
